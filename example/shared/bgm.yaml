@@ -1,0 +1,17 @@
+# BGM とオープニングの設定。台本の先頭の bgm: / opening: に書いた名前を使う。none なら付けない。
+# file は shared/ から見た場所。曲は scripts/bgm.py(ACE-Step 1.5)などで用意する。
+
+bgm:
+  default:
+    file: bgm/bgm.wav        # このファイルは同梱していない。用意してから台本で bgm: default にする
+    below_voice: 16          # 声よりどれだけ小さくするか(LUFS の差)。大きいほど BGM が小さい
+
+opening:
+  default:
+    # file: bgm/opening.wav  # オープニング曲(なくてもよい)
+    below_voice: 2
+    logo: "osmv"
+    sub: "sample channel"
+    tagline: "サンプルの解説チャンネル"
+    seconds: 4.5             # オープニングの長さ(起動画面 → ロゴとキャラ)
+    door_seconds: 2.5        # 扉(その回のタイトル)

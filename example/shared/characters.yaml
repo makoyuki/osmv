@@ -1,0 +1,42 @@
+# キャラクター設定。台本の中では A / B と書く。ここを変えても台本は直さなくてよい。
+
+A:
+  name: "解説役"            # 画面・確認シートに出す名前
+  role: 解説役
+  faces: [normal, smile, surprise, trouble, think, doya, sad]
+  image_dir: characters/A/  # 立ち絵 {表情}_{closed,open}.png(背景透過)。なければ仮の枠を出す
+  voice:
+    voice_id: charA         # Irodori-TTS-Server の voices に登録した名前(未登録なら caption だけで作る)
+    caption: "若い男性の声。落ち着いていて知的、親しみやすく説明上手な話し方。"
+    speed: 1.2              # 話す速さ(1.0=標準)。声の高さは変わらない
+    effect: yukkuri         # 声の加工(voice.py の EFFECTS: none / yukkuri)
+    seed: 11
+  position: right           # 画面上の位置
+
+B:
+  name: "聞き役"
+  role: 聞き役
+  faces: [normal, smile, surprise, trouble, think, doya, sad]
+  image_dir: characters/B/
+  flip: false               # 立ち絵を左右反転するか(顔が画面の外を向くときに true)
+  voice:
+    voice_id: charB
+    caption: "明るく元気な少女の声。好奇心いっぱいで、テンポよく相づちを打つ話し方。"
+    speed: 1.0
+    effect: yukkuri
+    seed: 11
+  position: left
+
+# 表情ごとの既定の声の調子(セリフに tone がないときに使う)
+face_tone:
+  normal: ""
+  smile: "楽しそうに"
+  surprise: "驚いたように"
+  trouble: "困ったように"
+  think: "考えながら"
+  doya: "得意げに"
+  sad: "残念そうに"
+
+# 動画全体のテンポ(台本の先頭に gap: を書くと、その回だけ変えられる)
+pace:
+  gap: 0.2   # セリフとセリフの間の無音(秒)。行ごとの pause はこれに足される

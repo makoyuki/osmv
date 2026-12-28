@@ -1,0 +1,12 @@
+# scripts/inpaint.py の設定(Forge で絵の一部だけ描き直す)
+# checkpoint: Forge の画面に出るチェックポイント名。書かなければ Forge で選んでいるものを使う
+# checkpoint: "Pony\\example.safetensors"
+head: "score_9, score_8_up, score_7_up, source_anime, rating_safe, chibi, anime coloring, "
+chars:
+  # 色(目・髪・服)は必ず書く。部分を描き直すときに書かないと色が変わる
+  A: "1boy, black hair, (blue eyes:1.2), navy blue glasses, "
+  B: "1girl, adult woman, brown hair, orange eyes, ponytail, "
+negative: "score_4, score_5, score_6, nsfw, text, watermark, extra mouth, extra eyes"
+steps: 28
+cfg_scale: 4.5
+sampler: "Euler a"

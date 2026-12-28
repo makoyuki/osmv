@@ -1,0 +1,12 @@
+CLAUDE.md
+.venv/
+__pycache__/
+*.pyc
+
+# 作業フォルダの生成物(example を作業フォルダにして試したとき)
+example/episodes/*/2*_voice/
+example/episodes/*/2*_slides/
+example/episodes/*/2*_build/
+example/episodes/*/2*_opening/
+example/episodes/*/2*_description/
+example/episodes/*/2*_script/sheet.md

@@ -1,0 +1,105 @@
+# 単体編の台本ひな形(osmv-script/1)
+# 書き方は README.md の「台本の書き方」を参照。
+# 目安: 全体 8〜12分(2400〜3600字・セリフ70〜110)。収まらなければ前編・後編に分ける。
+# 「〜」で囲んだところを書き換える。要らない場面は消し、見どころの場面は数を増減してよい。
+
+format: osmv-script/1
+title: "〜動画のタイトル〜"
+type: single
+source:
+  - book: "〜本の名前と号〜"
+    file: "〜原稿ファイルの場所〜"
+info_as_of: "〜情報の時点〜"
+bgm: default
+
+scenes:
+  # ---- オープニング(30秒) ----
+  - id: op
+    chapter: "オープニング"
+    show:
+      slide: title
+      heading: "〜タイトル〜"
+      sub: "〜サブタイトル〜"
+    lines:
+      - A: "〜あいさつと、今回のOS〜"
+      - B: "〜反応〜"
+      - A: "〜つかみ: このOSのいちばん面白いところを先に言う〜"
+
+  # ---- どんなOSか(1〜2分) ----
+  - id: about
+    chapter: "〜OS名〜ってどんなOS?"
+    show:
+      slide: oscard
+      name: "〜OS名〜"
+      url: "〜公式サイト〜"
+      lineage: "〜系統〜"
+      version: "〜試した版〜"
+      released: "〜公開日〜"
+      media: "〜起動媒体〜"
+      tested_on: "〜試した環境〜"
+      status: "〜今の状態(例: 開発終了)〜"
+      status_checked: "2026-10-20"
+      retested: false
+    lines:
+      - A: "〜今の状態と、いつの時点の話か〜"
+      - A: "〜生まれ・歴史〜"
+      - B: "〜疑問〜"
+      - A: "〜特徴〜"
+        show: {slide: bullets, heading: "〜OS名〜の特徴", items: ["〜", "〜", "〜"]}
+
+  # ---- 入手と準備(1分) ----
+  - id: prepare
+    chapter: "入手と準備"
+    show:
+      slide: bullets
+      heading: "用意するもの"
+      items: ["〜", "〜"]
+    lines:
+      - A: "〜どこで手に入るか〜"
+      - A: "〜何で動かすか(実機 / 仮想マシン)〜"
+      - B: "〜反応〜"
+
+  # ---- インストール・起動(1〜3分) ----
+  - id: install
+    chapter: "インストール"
+    lines:
+      - A: "〜手順1〜"
+        show: {image: "〜画像〜"}
+      - B: "〜反応〜"
+      - A: "〜手順2・ハマったところ〜"
+        show: {image: "〜画像〜"}
+
+  # ---- 使ってみる(見どころ1つにつき1〜2分。2〜4個) ----
+  - id: try1
+    chapter: "〜見どころ1〜"
+    lines:
+      - A: "〜〜"
+        show: {image: "〜画像〜", effect: zoom-in}   # 録画なら {video: "〜.mp4〜", start: 0, end: 30, speed: 1.0}
+      - B: "〜〜"
+
+  - id: try2
+    chapter: "〜見どころ2〜"
+    lines:
+      - A: "〜〜"
+        show: {image: "〜画像〜"}
+      - B: "〜〜"
+
+  # ---- まとめ(1分) ----
+  - id: summary
+    chapter: "まとめ"
+    show:
+      slide: bullets
+      heading: "まとめ"
+      items: ["〜良かったところ〜", "〜困ったところ〜", "〜おすすめ度〜"]
+    lines:
+      - B: "〜結局どうだった?〜"
+      - A: "〜まとめ〜"
+
+  # ---- エンディング(30秒) ----
+  - id: ed
+    chapter: "エンディング"
+    show:
+      slide: ending
+    lines:
+      - A: "〜ネタ元の本の紹介〜"
+      - B: "〜締め〜"

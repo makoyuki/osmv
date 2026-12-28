@@ -1,0 +1,44 @@
+# 動作確認用の短い台本(スライドだけなので、画像や録画は要らない)
+format: osmv-script/1
+title: "osmv のサンプル"
+type: single
+description: "osmv で作ったサンプルの動画です。"
+bgm: none          # BGM の曲を用意したら default に
+opening: default   # オープニング(曲なし。shared/bgm.yaml の opening.default)
+
+scenes:
+  - id: op
+    chapter: "オープニング"
+    show:
+      slide: title
+      heading: "osmv のサンプル"
+      sub: "台本から動画を作る"
+    lines:
+      - A: "こんにちは。今日は、台本から動画を作るツールを紹介するよ"
+        face: smile
+      - B: "台本だけで、動画になるの?"
+        face: surprise
+
+  - id: how
+    chapter: "しくみ"
+    sign: "1. しくみ"
+    show:
+      slide: bullets
+      heading: "作り方の流れ"
+      items: ["台本を YAML で書く", "声は音声合成で作る", "画面は Python で描く", "ffmpeg でつなぐ"]
+    lines:
+      - A: "台本に書いたセリフを、音声合成で1行ずつ声にするんだ"
+      - B: "画面はどうやって作るの?"
+        face: think
+      - A: "Pythonで1行ごとに絵を描いて、ffmpegでつないでいるよ"
+        telop: "生成AIは部品だけ、組み立ては普通のプログラム"
+
+  - id: ed
+    chapter: "エンディング"
+    show:
+      slide: ending
+      sub: "osmv"
+    lines:
+      - B: "思ったより簡単そうだね"
+        face: smile
+      - A: "ご視聴ありがとうございました"

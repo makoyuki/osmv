@@ -1,0 +1,24 @@
+# 説明欄に載せるリンクの台帳。URL が変わったらここだけ直す。
+# status: active = 説明欄に出す / preparing = まだ出さない
+
+circle:
+  name: "サークル Example"
+  heading: "サークル Example の本"   # 説明欄の枠の見出し
+  site: "https://example.com/"
+
+# 本の販売先など。active のものだけ並べる
+shops:
+  - id: shop
+    label: "本の案内"
+    url: "https://example.com/books"
+    status: active
+
+# 1冊ごとのページ。台本の source.book と title を合わせると「この回の元ネタ」に出る
+books:
+  - title: "サンプル本 Vol.1"
+    full: "サンプル本 Vol.1(正式名)"
+    links:
+      pdf: "https://example.com/books/sample-vol1.pdf"
+
+# 商業誌。covers に挙げた名前の OS カード(slide: oscard の name)がある回と、チャンネル紹介(type: channel)に出す
+commercial: []
